@@ -318,6 +318,7 @@ function App() {
 
         <p className="sub-text">convert mp3 files to opus, ogg, or wav</p>
 
+        {/* Upload Section */}
         {(view === "upload" || view === "upload-exiting") && (
           <div
             className={`upload-area ${
@@ -365,6 +366,7 @@ function App() {
           </div>
         )}
 
+        {/* Conversion Section */}
         {(view === "conversion" || view === "conversion-exiting") && (
           <section
             ref={panelRef}
@@ -472,6 +474,7 @@ function App() {
           </section>
         )}
 
+        {/* Download Section */}
         {view === "download" && convertedFile && (
           <section
             ref={panelRef}

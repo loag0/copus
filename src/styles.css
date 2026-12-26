@@ -56,7 +56,7 @@ body {
   border-style: dashed;
   border-radius: 12px;
   height: clamp(40%, 6.7vh, 10%);
-  width: clamp(50%, 40vw, 67%);
+  width: clamp(50%, 40vw, 70%);
   align-items: center;
   justify-content: center;
   margin-top: 67px;
@@ -72,7 +72,7 @@ body {
   cursor: pointer;
 }
 .upload-area h2 {
-  font-size: clamp(0.67rem, 2vw, 2rem);
+  font-size: clamp(0.67rem, 1.6vw, 1.8rem);
   z-index: 1;
   transition: opacity 0.3s ease-in-out;
   font-weight: 500;
@@ -81,7 +81,7 @@ body {
   opacity: 0.2;
 }
 .upload-area p {
-  font-size: clamp(0.67rem, 2vw, 2rem);
+  font-size: clamp(0.67rem, 1.2vw, 1.6rem);
   color: red;
   z-index: 1;
   transition: opacity 0.3s ease-in-out;
